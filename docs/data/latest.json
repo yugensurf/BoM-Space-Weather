@@ -1,16 +1,6 @@
 {
-  "generated_at_utc": "2026-12-06 17:22:20",
+  "generated_at_utc": "2026-12-06 23:30:02",
   "k_last_72h": [
-    {
-      "valid_time_utc": "2026-12-03 18:00:00",
-      "analysis_time_utc": "2026-12-04 00:18:13",
-      "index": 1
-    },
-    {
-      "valid_time_utc": "2026-12-03 21:00:00",
-      "analysis_time_utc": "2026-12-04 00:18:13",
-      "index": 1
-    },
     {
       "valid_time_utc": "2026-12-04 00:00:00",
       "analysis_time_utc": "2026-12-05 00:08:13",
@@ -93,38 +83,48 @@
     },
     {
       "valid_time_utc": "2026-12-06 00:00:00",
-      "analysis_time_utc": "2026-12-06 17:18:10",
+      "analysis_time_utc": "2026-12-06 23:20:31",
       "index": 1
     },
     {
       "valid_time_utc": "2026-12-06 03:00:00",
-      "analysis_time_utc": "2026-12-06 17:18:10",
+      "analysis_time_utc": "2026-12-06 23:20:31",
       "index": 2
     },
     {
       "valid_time_utc": "2026-12-06 06:00:00",
-      "analysis_time_utc": "2026-12-06 17:18:10",
+      "analysis_time_utc": "2026-12-06 23:20:31",
       "index": 1
     },
     {
       "valid_time_utc": "2026-12-06 09:00:00",
-      "analysis_time_utc": "2026-12-06 17:18:10",
+      "analysis_time_utc": "2026-12-06 23:20:31",
       "index": 1
     },
     {
       "valid_time_utc": "2026-12-06 12:00:00",
-      "analysis_time_utc": "2026-12-06 17:18:10",
+      "analysis_time_utc": "2026-12-06 23:20:31",
       "index": 3
     },
     {
       "valid_time_utc": "2026-12-06 15:00:00",
-      "analysis_time_utc": "2026-12-06 17:18:10",
+      "analysis_time_utc": "2026-12-06 23:20:31",
+      "index": 2
+    },
+    {
+      "valid_time_utc": "2026-12-06 18:00:00",
+      "analysis_time_utc": "2026-12-06 23:20:31",
+      "index": 1
+    },
+    {
+      "valid_time_utc": "2026-12-06 21:00:00",
+      "analysis_time_utc": "2026-12-06 23:20:31",
       "index": 2
     }
   ],
   "latest_k": {
-    "valid_time_utc": "2026-12-06 15:00:00",
-    "analysis_time_utc": "2026-12-06 17:18:10",
+    "valid_time_utc": "2026-12-06 21:00:00",
+    "analysis_time_utc": "2026-12-06 23:20:31",
     "index": 2
   },
   "aurora": {
