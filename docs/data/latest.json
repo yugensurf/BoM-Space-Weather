@@ -1,16 +1,6 @@
 {
-  "generated_at_utc": "2026-12-17 23:44:28",
+  "generated_at_utc": "2026-12-18 03:36:17",
   "k_last_72h": [
-    {
-      "valid_time_utc": "2026-12-15 00:00:00",
-      "analysis_time_utc": "2026-12-16 00:16:19",
-      "index": 2
-    },
-    {
-      "valid_time_utc": "2026-12-15 03:00:00",
-      "analysis_time_utc": "2026-12-16 00:16:19",
-      "index": 2
-    },
     {
       "valid_time_utc": "2026-12-15 06:00:00",
       "analysis_time_utc": "2026-12-16 00:16:19",
@@ -83,49 +73,59 @@
     },
     {
       "valid_time_utc": "2026-12-17 00:00:00",
-      "analysis_time_utc": "2026-12-17 23:39:24",
+      "analysis_time_utc": "2026-12-18 00:08:13",
       "index": 1
     },
     {
       "valid_time_utc": "2026-12-17 03:00:00",
-      "analysis_time_utc": "2026-12-17 23:39:24",
+      "analysis_time_utc": "2026-12-18 00:08:13",
       "index": 1
     },
     {
       "valid_time_utc": "2026-12-17 06:00:00",
-      "analysis_time_utc": "2026-12-17 23:39:24",
+      "analysis_time_utc": "2026-12-18 00:08:13",
       "index": 1
     },
     {
       "valid_time_utc": "2026-12-17 09:00:00",
-      "analysis_time_utc": "2026-12-17 23:39:24",
+      "analysis_time_utc": "2026-12-18 00:08:13",
       "index": 1
     },
     {
       "valid_time_utc": "2026-12-17 12:00:00",
-      "analysis_time_utc": "2026-12-17 23:39:24",
+      "analysis_time_utc": "2026-12-18 00:08:13",
       "index": 2
     },
     {
       "valid_time_utc": "2026-12-17 15:00:00",
-      "analysis_time_utc": "2026-12-17 23:39:24",
+      "analysis_time_utc": "2026-12-18 00:08:13",
       "index": 2
     },
     {
       "valid_time_utc": "2026-12-17 18:00:00",
-      "analysis_time_utc": "2026-12-17 23:39:24",
+      "analysis_time_utc": "2026-12-18 00:08:13",
       "index": 1
     },
     {
       "valid_time_utc": "2026-12-17 21:00:00",
-      "analysis_time_utc": "2026-12-17 23:39:24",
+      "analysis_time_utc": "2026-12-18 00:08:13",
       "index": 1
+    },
+    {
+      "valid_time_utc": "2026-12-18 00:00:00",
+      "analysis_time_utc": "2026-12-18 03:30:16",
+      "index": 1
+    },
+    {
+      "valid_time_utc": "2026-12-18 03:00:00",
+      "analysis_time_utc": "2026-12-18 03:30:16",
+      "index": 0
     }
   ],
   "latest_k": {
-    "valid_time_utc": "2026-12-17 21:00:00",
-    "analysis_time_utc": "2026-12-17 23:39:24",
-    "index": 1
+    "valid_time_utc": "2026-12-18 03:00:00",
+    "analysis_time_utc": "2026-12-18 03:30:16",
+    "index": 0
   },
   "aurora": {
     "alert": [],
